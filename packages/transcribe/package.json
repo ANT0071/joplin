@@ -15,12 +15,12 @@
   },
   "dependencies": {
     "@joplin/utils": "~3.4",
-    "@koa/cors": "3.4.3",
+    "@koa/cors": "5.0.0",
     "dotenv": "16.5.0",
     "file-type": "16.5.4",
     "fs-extra": "11.2.0",
     "knex": "3.1.0",
-    "koa": "2.16.1",
+    "koa": "3.0.1",
     "koa-body": "6.0.1",
     "pg-boss": "10.2.0",
     "sqlite3": "5.1.6"
